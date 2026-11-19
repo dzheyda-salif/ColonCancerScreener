@@ -1,6 +1,6 @@
 .venv/
+.idea/
 __pycache__/
 *.py[cod]
 GSE44076_series_matrix.txt
 *.pkl
-.idea/
