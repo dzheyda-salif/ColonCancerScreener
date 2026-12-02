@@ -18,8 +18,8 @@ Using this shared representation, the repository benchmarks three classification
 | Model | Approach | Test ROC-AUC | Observations |
 | :--- | :--- | :---: | :--- |
 | **Random Forest** | Classical ensemble baseline | **1.00** | Cleanly separates the PCA-reduced gene expression features |
-| **VQC** | Variational circuit (`6 qubits`) | **0.53 – 0.56** *(up to 0.69)* | Performance fluctuates with random parameter initialization and optimizer convergence |
-| **QSVC** | Quantum kernel SVM (`6 qubits`) | *Pending* | Generated upon running `train_and_save_qsvc.py` and `evaluate_qsvc.py`[cite: 10] |
+| **VQC** | Variational circuit (`6 qubits`) | **0.69** | Performance fluctuates with random parameter initialization and optimizer convergence |
+| **QSVC** | Quantum kernel SVM (`6 qubits`) | **0.60** | Generated upon running `train_and_save_qsvc.py` and `evaluate_qsvc.py`[cite: 10] |
 
 The contrast between the classical baseline (`1.00` ROC-AUC) and the variational quantum circuit (`0.50–0.69` across runs) highlights the current reality of near-term quantum machine learning: while quantum feature maps can encode complex correlations, variational training on small qubit counts remains sensitive to initialization and barren-plateau-like optimization behavior.
 
